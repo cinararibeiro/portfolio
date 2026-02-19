@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinara Ribeiro | Portfolio Analytics & BI</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .timeline-dot::before {
+            content: '';
+            position: absolute;
+            left: -9px;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #2563eb;
+            border: 4px solid #f8fafc;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-slate-50 text-slate-900 selection:bg-blue-100 selection:text-blue-900">
+
+    <!-- Navegação -->
+    <nav class="fixed top-0 w-full bg-white/80 backdrop-blur-md border-b border-slate-200 z-50">
+        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+            <span class="text-xl font-bold tracking-tight text-blue-700">CINARA<span class="text-slate-400">RIBEIRO</span></span>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#inicio" class="hover:text-blue-600 transition-colors">Início</a>
+                <a href="#sobre" class="hover:text-blue-600 transition-colors">Sobre</a>
+                <a href="https://app.xperiun.com/in/cinararibeiro" target="_blank" class="text-blue-600 hover:underline flex items-center gap-1 transition-colors">
+                    Portfólio <i data-lucide="external-link" class="w-3 h-3"></i>
+                </a>
+                <a href="#experiencia" class="hover:text-blue-600 transition-colors">Experiência</a>
+                <a href="#habilidades" class="hover:text-blue-600 transition-colors">Habilidades</a>
+            </div>
+            <a href="https://wa.me/5575999249563" target="_blank" class="bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-blue-700 transition-all shadow-sm">
+                Contato
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="pt-32 pb-20 px-6">
+        <div class="max-w-6xl mx-auto text-center md:text-left grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="inline-flex items-center space-x-2 bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-xs font-bold mb-6">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-600"></span>
+                    </span>
+                    <span>DISPONÍVEL PARA PROJETOS ESTRATÉGICOS</span>
+                </div>
+                <h1 class="text-5xl md:text-6xl font-extrabold text-slate-900 mb-6 leading-tight">
+                    Transformando dados em <span class="text-blue-600">decisões inteligentes.</span>
+                </h1>
+                <p class="text-lg text-slate-600 mb-8 max-w-xl leading-relaxed">
+                    Analista de Dados com mais de 10 anos de experiência em tecnologia. Especialista em Power BI, People Analytics e automação de fluxos operacionais.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+                    <a href="https://app.xperiun.com/in/cinararibeiro" target="_blank" class="flex items-center space-x-2 bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 transition-all shadow-lg shadow-blue-200">
+                        <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                        <span>Ver Portfólio de Projetos</span>
+                    </a>
+                    <a href="https://linkedin.com/in/cinara-ribeiro" target="_blank" class="flex items-center space-x-2 bg-slate-900 text-white px-6 py-3 rounded-xl hover:bg-slate-800 transition-all">
+                        <i data-lucide="linkedin" class="w-5 h-5"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+                <div class="mt-8 flex items-center space-x-4 text-slate-500 justify-center md:justify-start">
+                    <div class="flex items-center space-x-1">
+                        <i data-lucide="map-pin" class="w-[18px] h-[18px]"></i>
+                        <span class="text-sm">Feira de Santana, BA</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hidden md:flex justify-end">
+                <div class="relative">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl blur opacity-20 transition duration-1000"></div>
+                    <div class="relative bg-white p-8 rounded-2xl shadow-xl border border-slate-100">
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-blue-100 p-3 rounded-lg text-blue-600">
+                                    <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-500 font-medium">Data Visualization</p>
+                                    <p class="text-lg font-bold">Dashboards Estratégicos</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-indigo-100 p-3 rounded-lg text-indigo-600">
+                                    <i data-lucide="workflow" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-500 font-medium">Automação</p>
+                                    <p class="text-lg font-bold">n8n, Zapier & Bots</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="bg-emerald-100 p-3 rounded-lg text-emerald-600">
+                                    <i data-lucide="layers" class="w-6 h-6"></i>
+                                </div>
+                                <div>
+                                    <p class="text-sm text-slate-500 font-medium">Analytics</p>
+                                    <p class="text-lg font-bold">People Analytics Specialist</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Resumo -->
+    <section id="sobre" class="py-16 bg-white border-y border-slate-200">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-12">
+                <div class="col-span-2">
+                    <h2 class="text-2xl font-bold mb-4 flex items-center gap-2">
+                        <i data-lucide="chevron-right" class="text-blue-600"></i> Resumo Profissional
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed text-lg">
+                        Analista de Dados com forte atuação em Data Visualization e Business Intelligence. Experiência prática na construção de ecossistemas de dados, automação de processos e análise de indicadores para suporte à tomada de decisão. Perfil analítico orientado a resultados, capaz de transformar dados operacionais em ganhos reais de eficiência.
+                    </p>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200">
+                    <div class="text-4xl font-black text-blue-600 mb-1">10+ Anos</div>
+                    <p class="text-sm font-bold text-slate-500 uppercase tracking-wider">Experiência em Tech</p>
+                    <div class="mt-6 space-y-2">
+                        <div class="flex justify-between text-sm">
+                            <span class="text-slate-600">Data & BI</span>
+                            <span class="font-bold">Especialista</span>
+                        </div>
+                        <div class="w-full bg-slate-200 h-1.5 rounded-full overflow-hidden">
+                            <div class="bg-blue-600 h-full w-[90%]"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experiência -->
+    <section id="experiencia" class="py-24 px-6 bg-slate-50">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold text-center mb-16">Trajetória Profissional</h2>
+            
+            <div class="space-y-12">
+                <!-- Item 1 -->
+                <div class="relative pl-8 border-l-2 border-slate-200 last:border-l-0 pb-4">
+                    <div class="timeline-dot"></div>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">Analista de Operações e Dados</h3>
+                                <p class="text-blue-600 font-semibold">Huggy</p>
+                            </div>
+                            <div class="flex items-center text-slate-500 text-sm font-medium">
+                                <i data-lucide="calendar" class="w-4 h-4 mr-2"></i>
+                                Abr/2024 - Atual
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">Data Analytics</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">Power BI</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">People Analytics</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">Automação</span>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start text-slate-600 leading-relaxed">
+                                <i data-lucide="chevron-right" class="text-blue-500 mt-1 shrink-0 mr-2 w-[18px] h-[18px]"></i>
+                                <span>Estruturou o ecossistema de dashboards do time de People, apoiando decisões estratégicas.</span>
+                            </li>
+                            <li class="flex items-start text-slate-600 leading-relaxed">
+                                <i data-lucide="chevron-right" class="text-blue-500 mt-1 shrink-0 mr-2 w-[18px] h-[18px]"></i>
+                                <span>Criou dashboards analíticos para turnover, T&D, recrutamento e People Talks.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="relative pl-8 border-l-2 border-slate-200 last:border-l-0 pb-4">
+                    <div class="timeline-dot"></div>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-200 hover:shadow-md transition-shadow">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-4 gap-2">
+                            <div>
+                                <h3 class="text-xl font-bold text-slate-900">Analista de Infraestrutura de TI</h3>
+                                <p class="text-blue-600 font-semibold">Huggy</p>
+                            </div>
+                            <div class="flex items-center text-slate-500 text-sm font-medium">
+                                <i data-lucide="calendar" class="w-4 h-4 mr-2"></i>
+                                Mar/2020 - Mar/2024
+                            </div>
+                        </div>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">Operações de TI</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">Gestão de Ativos</span>
+                            <span class="px-3 py-1 bg-slate-100 text-slate-600 text-xs font-bold rounded-md">Snipe-IT</span>
+                        </div>
+                        <ul class="space-y-3">
+                            <li class="flex items-start text-slate-600 leading-relaxed">
+                                <i data-lucide="chevron-right" class="text-blue-500 mt-1 shrink-0 mr-2 w-[18px] h-[18px]"></i>
+                                <span>Gerenciou ciclo de vida de ativos tecnológicos e infraestrutura corporativa.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="py-24 px-6 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Competências Técnicas</h2>
+                <p class="text-slate-500">Ferramentas e metodologias que compõem meu stack tecnológico</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- BI -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:bg-blue-50 transition-colors">
+                    <h3 class="font-bold text-slate-900 mb-4 pb-2 border-b border-slate-200">BI & Visualização</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">Power BI</span>
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">Looker Studio</span>
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">DAX</span>
+                    </div>
+                </div>
+                <!-- Analytics -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:bg-blue-50 transition-colors">
+                    <h3 class="font-bold text-slate-900 mb-4 pb-2 border-b border-slate-200">Analytics</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">People Analytics</span>
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">KPIs RH</span>
+                    </div>
+                </div>
+                <!-- Automação -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:bg-blue-50 transition-colors">
+                    <h3 class="font-bold text-slate-900 mb-4 pb-2 border-b border-slate-200">Automação</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">n8n</span>
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">Zapier</span>
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">Bots</span>
+                    </div>
+                </div>
+                <!-- Infra -->
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-100 hover:bg-blue-50 transition-colors">
+                    <h3 class="font-bold text-slate-900 mb-4 pb-2 border-b border-slate-200">Infraestrutura</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">Gestão Ativos</span>
+                        <span class="text-sm text-slate-600 bg-white px-3 py-1 rounded-lg border border-slate-200 shadow-sm">Redes</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 px-6 bg-slate-900 text-white text-center">
+        <div class="max-w-6xl mx-auto">
+            <p class="font-bold text-lg mb-4">Cinara Ribeiro</p>
+            <div class="flex justify-center space-x-6 mb-8">
+                <a href="mailto:cinararibeiro.ti@gmail.com" class="text-slate-400 hover:text-blue-400 transition-colors" title="Email"><i data-lucide="mail"></i></a>
+                <a href="https://linkedin.com/in/cinara-ribeiro" target="_blank" class="text-slate-400 hover:text-blue-400 transition-colors" title="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="https://app.xperiun.com/in/cinararibeiro" target="_blank" class="text-slate-400 hover:text-blue-400 transition-colors" title="Portfólio de Projetos"><i data-lucide="layout-dashboard"></i></a>
+                <a href="https://wa.me/5575999249563" target="_blank" class="text-slate-400 hover:text-blue-400 transition-colors" title="WhatsApp"><i data-lucide="message-square"></i></a>
+            </div>
+            <p class="text-slate-500 text-sm">© <span id="year"></span> — Analista de Dados & BI</p>
+        </div>
+    </footer>
+
+    <script>
+        // Inicializa os ícones Lucide
+        lucide.createIcons();
+        // Ano dinâmico no footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
